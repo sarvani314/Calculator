@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width:100%;
+    height:100vh;
+    background-color:lightcoral;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:15em;
+    
+}
+.container{
+    width:400px;
+    background:black;
+    border-radius:15px;
+    box-shadow:0 10px 20px #999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+
+}
+.container .screen{
+    margin-bottom: 15px;
+    width:100%;
+    height:80px;
+    padding:0 5%;
+    border:2px solid black;
+    background-color: #555;
+    display:flex;
+    align-items:center;
+    justify-content:end;
+    font-weight: 520;
+    font-size:24px;
+    color:white;
+    outline:5px solid #222;
+
+}
+.container .button-container{
+    width:100%;
+    padding:15px 5%;
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border:2px solid black;
+    background-color: #ddd;
+    cursor:pointer;
+    outline:5px solid #555;
+}
+.container .button-container button{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#333;
+    color:white;
+    cursor:pointer;
+    font-size:20px;
+    padding:15px 20px;
+    margin:5px 5px;
+    font-weight:bold;
+    transition:all ease-in 0.25s;
+    box-shadow:inset 5px 0 15px #555,
+               inset 2px 0px 5px grey;
+}
+.container .button-container .op{
+    background-color: darkorange;
+    border:2px solid orange;
+    box-shadow: inset 5px 0 5px #ff7f00,
+                inset 5px 0 5px #ff7f00;
+
+}
+.container .button-container button:active{
+    box-shadow:inset -5px 0 5px #eee;
+    scale:0.95;
+}
+.container .button-container button{
+    background-color:rgb(82, 110, 225);
+    border:2px solid orange;
+    box-shadow:inset 5px 0 5px rgb(82, 110, 225);
+
+}
+.container .button-container .equal{
+    background-color:green;
+    border:2px solid green;
+    box-shadow:inset 5px 0 5px green;
+}
+.container .button-container .clear{
+    background-color:brown;
+    border:2px solid brown;
+    box-shadow:inset 5px 0 5px brown;
+}
